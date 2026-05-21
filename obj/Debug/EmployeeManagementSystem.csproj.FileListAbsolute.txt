@@ -1,0 +1,14 @@
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\bin\Debug\EmployeeManagementSystem.exe.config
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\bin\Debug\EmployeeManagementSystem.exe
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\bin\Debug\EmployeeManagementSystem.pdb
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\bin\Debug\Guna.UI2.dll
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\bin\Debug\Newtonsoft.Json.dll
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\bin\Debug\Newtonsoft.Json.xml
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\obj\Debug\EmployeeManagementSystem.csproj.AssemblyReference.cache
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\obj\Debug\EmployeeManagementSystem.Form1.resources
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\obj\Debug\EmployeeManagementSystem.Properties.Resources.resources
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\obj\Debug\EmployeeManagementSystem.csproj.GenerateResource.cache
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\obj\Debug\EmployeeManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\obj\Debug\Employee.A4622930.Up2Date
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\obj\Debug\EmployeeManagementSystem.exe
+C:\Users\itlgu\Desktop\EmployeeManagementSystem\obj\Debug\EmployeeManagementSystem.pdb
